@@ -4,4 +4,5 @@ default {
 	transition glitch
 	mode fill
 	transition_duration 10
+	pause_on_fullscreen 5
 }
