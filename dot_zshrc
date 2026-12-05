@@ -24,6 +24,6 @@ source $ZSH_CUSTOM/env.zsh
 bindkey '\el' down-case-word
 
 # greetings and salutations
-whence -p figlet &>/dev/null && { echo && figlet -cf "$(shuf -n 1 $ZSH_CUSTOM/zsh-greet-fonts)" -w "$COLUMNS" "$(shuf -n 1 $ZSH_CUSTOM/zsh-greets)" }
-# whence -p zshlet &>/dev/null && zshlet "$(shuf -n 1 $ZSH_CUSTOM/zsh-greets)"
-# whence -p fastfetch &>/dev/null && fastfetch --logo none && echo
+whence figlet &>/dev/null && { echo && figlet -cf "$(shuf -n 1 $ZSH_CUSTOM/zsh-greet-fonts)" -w "$COLUMNS" "$(shuf -n 1 $ZSH_CUSTOM/zsh-greets)" }
+# whence zshlet &>/dev/null && zshlet "$(shuf -n 1 $ZSH_CUSTOM/zsh-greets)"
+# whence fastfetch &>/dev/null && fastfetch --logo none && echo
