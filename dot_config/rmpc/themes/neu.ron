@@ -94,11 +94,11 @@
 		(
 			prop: (
 				kind: Group([
-					(kind: Property(Disc)),
-					(kind: Text("-")),
-					(kind: Property(Track)),
+					(kind: Property(Disc), style: (fg: "yellow")),
+					(kind: Text("-"), style: (fg: "yellow")),
+					(kind: Property(Track), style: (fg: "yellow")),
 				]),
-			style: (fg: "yellow"),
+				style: (fg: "yellow"),
 				default: (kind: Property(Track), style: (fg: "yellow"), default: (kind: Text("00"), style: (fg: "yellow")))
 			),
 			label_prop: (kind: Text("NO"), style: (fg: "yellow", modifiers: "Bold")),
