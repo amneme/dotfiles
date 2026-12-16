@@ -72,4 +72,4 @@ virt-viewer, guestfs-tools, qemu-full, libvirt, dmidecode, edk2-ovmf, dnsmasq, s
 yt-dlp@uv|pip, bandcamp-dl-git@uv|git, wiremix, fluidsynth, soundfont-fluid, ardour, audacity, lilypond, musescore, metronome, kid3-qt, lrcsync@git
 
 == [OTHER] ==
-rofimoji, wtype, deskflow
+rofimoji, wtype, deskflow, wf-recorder
