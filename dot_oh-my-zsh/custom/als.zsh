@@ -22,6 +22,8 @@ alias bcdl='bandcamp-dl --base-dir "$USR_MUSIC_DIR" -er -c "-" -s "-" -x lower -
 alias :q='exit'
 alias :wq='exit'
 alias q='exit'
+alias autopulse=$'pactl set-default-source "${${(@ps:\\t:)$(pactl list sources short | grep -E \'analog-stereo|RUNNING\')}[2]}"'
+alias rec='wf-recorder -a -f "$(xdg-user-dir VIDEOS)/$(date +"%y.%m.%d-%H.%M.%S").mkv"'
 alias rsync-exfat='sudo rsync -rltDv --delete --modify-window=1 --progress'
 alias aster='astroterm -Cubcl 2.5 -r $(( (0.0+COLUMNS) / (0.0+LINES) ))'
 cdgame() { cd "$USR_GAME_DIR/$@" }
